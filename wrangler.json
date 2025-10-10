@@ -6,11 +6,13 @@
   "upload_source_maps": true,
   "migrations": [
     {
-      "new_sqlite_classes": ["MyDurableObject"],
+      "new_sqlite_classes": ["// wrangler.json
+"name": "quiet-recipe-9ebe","],
       "tag": "v1"
     }
   ],
-  "durable_objects": {
+  "durable_objects": {// wrangler.json
+"name": "quiet-recipe-9ebe",
     "bindings": [
       {
         "class_name": "MyDurableObject",
